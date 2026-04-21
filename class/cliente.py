@@ -147,3 +147,4 @@ if __name__ == "__main__":
         cliente.cedula = "12345ABC90"
     except ValueError as e:
         print(e)
+
